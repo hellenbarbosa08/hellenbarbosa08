@@ -1,72 +1,90 @@
 
-<h1 align="center">Hellen Barbosa</h1>
 
-<p align="center">
-  Engenharia da Computação • Infraestrutura • Redes • Sistemas
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=4"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102A43,100:1F6FEB&height=200&section=header&text=hellen.dev&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Infraestrutura%20%7C%20Redes%20%7C%20C%C3%B3digo&descAlignY=60&descSize=16"/>
 
-## Sobre mim
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=58A6FF&center=true&vCenter=true&width=600&lines=Explorando+o+mundo+da+tecnologia;Construindo%2C+testando+e+aprendendo;Entendendo+o+que+existe+por+tr%C3%A1s+dos+sistemas" />
 
-Bacharel em Ciência e Tecnologia e graduanda em Engenharia da Computação pela Universidade Federal do Maranhão (UFMA).
+</div>
 
-Tenho interesse em infraestrutura de TI, redes de computadores, administração de sistemas, servidores, automação e desenvolvimento de software.
+### `❯ whoami`
 
-Busco compreender a tecnologia de forma integrada, desde o desenvolvimento de aplicações até a infraestrutura que sustenta seu funcionamento.
+Oi, sou a Hellen! Bacharel em Ciência e Tecnologia e estudante de Engenharia da Computação na UFMA.
 
-## Áreas de interesse
+Gosto de entender como as coisas funcionam por trás das telas, conectar sistemas, explorar tecnologias e transformar conhecimento em prática.
 
-- Infraestrutura de TI
-- Redes de computadores
-- Sistemas operacionais e servidores
-- Monitoramento e diagnóstico de sistemas
-- Automação de processos
-- Desenvolvimento de software
+```bash
+hellen@linux:~$ cat interesses.txt
 
-## Tecnologias e ferramentas
+> Infraestrutura e redes de computadores
+> Linux, servidores e serviços de rede
+> Monitoramento e automação
+> Desenvolvimento de software
+> Aprendizado através de laboratórios
+```
 
-### Infraestrutura e redes
+---
 
-![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-161B22?style=for-the-badge&logo=ubuntu&logoColor=E95420)
-![Cisco](https://img.shields.io/badge/Cisco-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF)
-![Nginx](https://img.shields.io/badge/Nginx-161B22?style=for-the-badge&logo=nginx&logoColor=009639)
-![Zabbix](https://img.shields.io/badge/Zabbix-161B22?style=for-the-badge&logo=zabbix&logoColor=FF0000)
-![WSL](https://img.shields.io/badge/WSL_2-161B22?style=for-the-badge)
+<div align="center">
 
-### Desenvolvimento e versionamento
+### Minha caixa de ferramentas
 
-![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF)
+**Infraestrutura e sistemas**
 
-## Projeto em destaque
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,nginx&theme=dark" />
 
-### Rede Corporativa — Alfa Engenharia
+<br><br>
 
-Laboratório prático voltado à infraestrutura corporativa, redes de computadores, administração de sistemas Linux e monitoramento.
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-161B22?style=for-the-badge&logo=cisco&logoColor=58A6FF)
+![Zabbix](https://img.shields.io/badge/Zabbix-161B22?style=for-the-badge&logoColor=FF0000)
+![WSL2](https://img.shields.io/badge/WSL_2-161B22?style=for-the-badge)
 
-**Conhecimentos aplicados:**
+**Desenvolvimento e versionamento**
 
-- Endereçamento IPv4 e VLSM
-- VLANs e roteamento inter-VLAN
-- DHCP e DHCP Relay
-- NAT/PAT e ACLs
-- Administração remota via SSH
-- Servidor web Nginx
-- Monitoramento local com Zabbix Agent 2
-- Diagnóstico de falhas e documentação técnica
+<img src="https://skillicons.dev/icons?i=java,git,github,vscode&theme=dark" />
 
-[Conheça o projeto](https://github.com/hellenbarbosa08/rede_Alfa_eng)
+</div>
 
-## Formação acadêmica
+---
 
-- Engenharia da Computação — UFMA (Em andamento)
-- Bacharelado em Ciência e Tecnologia — UFMA (Concluído)
+### `❯ ls ./laboratorios`
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1f6feb,100:0d1117&height=4"/>
-</p>
+#### Rede Corporativa — Alfa Engenharia
+
+Laboratório prático de redes corporativas, serviços Linux, infraestrutura e monitoramento.
+
+```text
+alfa-engenharia/
+├── Redes corporativas
+│   ├── IPv4 e VLSM
+│   ├── VLANs e roteamento
+│   ├── DHCP e NAT/PAT
+│   └── ACLs e SSH
+│
+├── Sistemas Linux
+│   ├── Ubuntu e WSL 2
+│   ├── Nginx
+│   └── Diagnóstico de serviços
+│
+└── Monitoramento
+    └── Zabbix Agent 2
+```
+
+[![Explorar laboratório](https://img.shields.io/badge/Explorar_laborat%C3%B3rio-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hellenbarbosa08/rede_Alfa_eng)
+
+---
+
+<div align="center">
+
+### Atividade no GitHub
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=hellenbarbosa08&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true&custom_title=Minha%20atividade" />
+
+<br>
+
+`Construindo, testando, documentando e evoluindo.`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102A43,100:1F6FEB&height=100&section=footer"/>
+
+</div>
